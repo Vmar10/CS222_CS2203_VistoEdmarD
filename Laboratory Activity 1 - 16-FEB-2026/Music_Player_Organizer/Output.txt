@@ -1,0 +1,44 @@
+Songs to add: 3
+
+Song #1
+Title: Miniskirt
+Artist: AOA
+Duration (minutes): 3
+
+Song #2
+Title: This is For
+Artist: TWICE
+Duration (minutes): 2.11
+
+Song #3
+Title: Dance Alone
+Artist: Zior Park
+Duration (minutes): 3.06
+
+=== || MY PLAYLIST || ===
+Title                Artist          Time
+------------------------------------------
+Miniskirt            AOA             3.00
+This is For          TWICE           2.11
+Dance Alone          Zior Park       3.06
+
+Total Duration: 8.17 mins
+Average Duration: 2.72 mins
+
+
+Songs to add: 1
+
+Song #1
+Title:
+Artist:
+Duration (minutes):
+
+=== || MY PLAYLIST || ===
+Title                Artist          Time
+------------------------------------------
+Unknown              Unknown         0.00
+
+Total Duration: 0.00 mins
+Average Duration: 0.00 mins
+
+

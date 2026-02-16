@@ -1,0 +1,14 @@
+C:\Users\User\Downloads\AOOP\Music_Player_Organizer\bin\Debug\net8.0\Music_Player_Organizer.exe
+C:\Users\User\Downloads\AOOP\Music_Player_Organizer\bin\Debug\net8.0\Music_Player_Organizer.deps.json
+C:\Users\User\Downloads\AOOP\Music_Player_Organizer\bin\Debug\net8.0\Music_Player_Organizer.runtimeconfig.json
+C:\Users\User\Downloads\AOOP\Music_Player_Organizer\bin\Debug\net8.0\Music_Player_Organizer.dll
+C:\Users\User\Downloads\AOOP\Music_Player_Organizer\bin\Debug\net8.0\Music_Player_Organizer.pdb
+C:\Users\User\Downloads\AOOP\Music_Player_Organizer\obj\Debug\net8.0\Music_Player_Organizer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Downloads\AOOP\Music_Player_Organizer\obj\Debug\net8.0\Music_Player_Organizer.AssemblyInfoInputs.cache
+C:\Users\User\Downloads\AOOP\Music_Player_Organizer\obj\Debug\net8.0\Music_Player_Organizer.AssemblyInfo.cs
+C:\Users\User\Downloads\AOOP\Music_Player_Organizer\obj\Debug\net8.0\Music_Player_Organizer.csproj.CoreCompileInputs.cache
+C:\Users\User\Downloads\AOOP\Music_Player_Organizer\obj\Debug\net8.0\Music_Player_Organizer.dll
+C:\Users\User\Downloads\AOOP\Music_Player_Organizer\obj\Debug\net8.0\refint\Music_Player_Organizer.dll
+C:\Users\User\Downloads\AOOP\Music_Player_Organizer\obj\Debug\net8.0\Music_Player_Organizer.pdb
+C:\Users\User\Downloads\AOOP\Music_Player_Organizer\obj\Debug\net8.0\Music_Player_Organizer.genruntimeconfig.cache
+C:\Users\User\Downloads\AOOP\Music_Player_Organizer\obj\Debug\net8.0\ref\Music_Player_Organizer.dll

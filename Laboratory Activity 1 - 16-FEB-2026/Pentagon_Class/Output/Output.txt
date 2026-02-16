@@ -1,0 +1,11 @@
+Pentagon p1
+----------------------------------------
+Side length: 0
+Perimeter: 0.000
+Area: 0.000
+
+Pentagon p2
+----------------------------------------
+Side length: 5
+Perimeter: 25.000
+Area: 43.012
